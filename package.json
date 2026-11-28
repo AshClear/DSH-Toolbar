@@ -1,0 +1,8 @@
+{
+  "name": "dsh-toolbar",
+  "version": "1.0.0",
+  "description": "Session statistics pills for OpenCode Desktop: rounds/steps, TPS, TTFT, model/tool time, tokens, cache hit rate and context usage.",
+  "exports": {
+    "./gui-experimental": "./gui-experimental.cjs"
+  }
+}
