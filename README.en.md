@@ -18,6 +18,16 @@
 
 ---
 
+## 📸 Screenshots
+
+<p align="center"><img src="docs/4-pills.png" alt="The three stat pills" width="760"></p>
+
+| Session stats | Token usage | Context level |
+| :---: | :---: | :---: |
+| ![Session stats](docs/1-session-stats.png) | ![Token usage](docs/2-token-usage.png) | ![Context level](docs/3-context.png) |
+
+---
+
 ## Why DSH Toolbar
 
 > Anyone running long sessions cares about three things: how long the model took, how many tokens burned, and how much context is left. DSH Toolbar puts those three answers above the composer; one click opens the breakdown.

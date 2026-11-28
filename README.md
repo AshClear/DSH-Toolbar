@@ -18,6 +18,16 @@
 
 ---
 
+## 📸 界面预览
+
+<p align="center"><img src="docs/4-pills.png" alt="三个统计胶囊" width="760"></p>
+
+| 会话统计 | Token 用量 | 上下文水位 |
+| :---: | :---: | :---: |
+| ![会话统计](docs/1-session-stats.png) | ![Token 用量](docs/2-token-usage.png) | ![上下文水位](docs/3-context.png) |
+
+---
+
 ## 为什么是 DSH Toolbar
 
 > 跑长会话的人都在意三件事：模型花了多久、token 烧了多少、上下文还剩多少。DSH Toolbar 把这三个答案放在输入框上方，点一下就是明细。
