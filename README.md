@@ -93,15 +93,23 @@ Token 用量 · 399,600 tok
 
 ## 📦 安装
 
-### 1️⃣ 克隆仓库
+### 1️⃣ 放进全局插件目录（推荐）
 
 ```
-git clone https://github.com/AshClear/DSH-Toolbar.git
+git clone https://github.com/AshClear/DSH-Toolbar.git ~/.config/opencode/plugins/dsh-toolbar
 ```
 
-### 2️⃣ 注册插件
+`~/.config/opencode/plugins/` 下的插件会被**自动加载**，不用改任何配置。
 
-在全局 `opencode.json`（`~/.config/opencode/opencode.json`）的 `plugins` 数组里加目录**绝对路径**：
+> Windows PowerShell：
+> ```powershell
+> cd $env:USERPROFILE\.config\opencode\plugins
+> git clone https://github.com/AshClear/DSH-Toolbar.git dsh-toolbar
+> ```
+
+### 2️⃣ 或者放在其他位置
+
+如果克隆到别处，在全局 `opencode.json` 的 `plugins` 数组里加目录**绝对路径**：
 
 ```jsonc
 {
@@ -110,6 +118,8 @@ git clone https://github.com/AshClear/DSH-Toolbar.git
   ]
 }
 ```
+
+> ⚠️ 两种方式**二选一**。既放进全局插件目录、又在 `plugins` 数组里注册，会导致同一插件加载两次（第二个会报 `Duplicate plugin ID`）。
 
 ### 3️⃣ 启用与查看
 

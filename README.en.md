@@ -93,15 +93,23 @@ Context used 4% · ~36.9K / 1M
 
 ## 📦 Install
 
-### 1️⃣ Clone
+### 1️⃣ Clone into the global plugins directory (recommended)
 
 ```
-git clone https://github.com/AshClear/DSH-Toolbar.git
+git clone https://github.com/AshClear/DSH-Toolbar.git ~/.config/opencode/plugins/dsh-toolbar
 ```
 
-### 2️⃣ Register the plugin
+Anything under `~/.config/opencode/plugins/` is **auto-discovered** — no config edit needed.
 
-Add the directory's **absolute path** to the `plugins` array in your global `opencode.json` (`~/.config/opencode/opencode.json`):
+> Windows PowerShell:
+> ```powershell
+> cd $env:USERPROFILE\.config\opencode\plugins
+> git clone https://github.com/AshClear/DSH-Toolbar.git dsh-toolbar
+> ```
+
+### 2️⃣ Or keep it anywhere else
+
+If you cloned it somewhere else, add the directory's **absolute path** to the `plugins` array in your global `opencode.json`:
 
 ```jsonc
 {
@@ -110,6 +118,8 @@ Add the directory's **absolute path** to the `plugins` array in your global `ope
   ]
 }
 ```
+
+> ⚠️ Pick **one** of the two. Doing both loads the plugin twice (the second one fails with `Duplicate plugin ID`).
 
 ### 3️⃣ Enable and look
 
