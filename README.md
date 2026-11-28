@@ -4,7 +4,7 @@
 
 **零依赖 · 免构建 · 单文件 GUI 插件**
 
-[![Version](https://img.shields.io/badge/version-1.0.0-brightgreen)](https://github.com/AshClear/DSH-Toolbar/releases) [![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE) [![OpenCode](https://img.shields.io/badge/OpenCode_Desktop-2.4%2B-8B5CF6)](https://opencode.ai) [![Dependencies](https://img.shields.io/badge/dependencies-0-success)](#) [![Build](https://img.shields.io/badge/build-none_needed-blue)](#)
+[![Release](https://img.shields.io/github/v/release/AshClear/DSH-Toolbar?label=release&color=brightgreen)](https://github.com/AshClear/DSH-Toolbar/releases/latest) [![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE) [![OpenCode](https://img.shields.io/badge/OpenCode_Desktop-2.4%2B-8B5CF6)](https://opencode.ai) [![Dependencies](https://img.shields.io/badge/dependencies-0-success)](#) [![Build](https://img.shields.io/badge/build-none_needed-blue)](#) [![Stars](https://img.shields.io/github/stars/AshClear/DSH-Toolbar?color=yellow)](https://github.com/AshClear/DSH-Toolbar/stargazers)
 
 [**安装**](#-安装) · [**统计口径**](#-统计口径) · [**技术架构**](#-技术架构) · [**问题反馈**](https://github.com/AshClear/DSH-Toolbar/issues) · [English](README.en.md)
 

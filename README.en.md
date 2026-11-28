@@ -4,7 +4,7 @@
 
 **Zero deps · No build step · Single-file GUI plugin**
 
-[![Version](https://img.shields.io/badge/version-1.0.0-brightgreen)](https://github.com/AshClear/DSH-Toolbar/releases) [![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE) [![OpenCode](https://img.shields.io/badge/OpenCode_Desktop-2.4%2B-8B5CF6)](https://opencode.ai) [![Dependencies](https://img.shields.io/badge/dependencies-0-success)](#) [![Build](https://img.shields.io/badge/build-none_needed-blue)](#)
+[![Release](https://img.shields.io/github/v/release/AshClear/DSH-Toolbar?label=release&color=brightgreen)](https://github.com/AshClear/DSH-Toolbar/releases/latest) [![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE) [![OpenCode](https://img.shields.io/badge/OpenCode_Desktop-2.4%2B-8B5CF6)](https://opencode.ai) [![Dependencies](https://img.shields.io/badge/dependencies-0-success)](#) [![Build](https://img.shields.io/badge/build-none_needed-blue)](#) [![Stars](https://img.shields.io/github/stars/AshClear/DSH-Toolbar?color=yellow)](https://github.com/AshClear/DSH-Toolbar/stargazers)
 
 [**Install**](#-install) · [**Metric definitions**](#-metric-definitions) · [**Architecture**](#-architecture) · [**Issues**](https://github.com/AshClear/DSH-Toolbar/issues) · [中文](README.md)
 
