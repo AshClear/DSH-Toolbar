@@ -173,7 +173,6 @@ DSH-Toolbar/
 
 | Version | Date | Highlights |
 | --- | --- | --- |
-| v1.0.1 | 2026-11 | Context pill ring now fills proportionally to actual usage |
 | v1.0.0 | 2026-11 | First release: three pills + dsh-style popups; zero-dep single file; en/zh |
 
 ---
