@@ -36,7 +36,7 @@
 | --- | --- |
 | ⏱ **Session stats** | `2 rounds 16 steps · 43 tok/s`; click for model time / tool time / avg TTFT / TPS |
 | 🗄 **Token usage** | `400K tok · cache hit 93%`; click for uncached input / cache read / output, dsh-style formatting |
-| ◔ **Context level** | `4%`, turns yellow ≥70% and red ≥90%; click for the estimated system-tools / conversation split |
+| ◔ **Context level** | `4%`, ring filled proportionally to real usage; turns yellow ≥70% and red ≥90%; click for the estimated system-tools / conversation split |
 | 🌐 **Bilingual** | Labels follow the app language (English / Chinese) |
 | 🪶 **Single file, zero deps** | Hand-written CommonJS; no install, no build — clone and register |
 | 🔁 **Hot reload** | Save the `.cjs` and it applies; no Desktop restart |
@@ -86,6 +86,7 @@ Context used 4% · ~36.9K / 1M
 ▪ Conversation       ~25.2K
 ```
 
+- The ring is filled proportionally to real usage (2% steps), so it matches the percentage next to it
 - Gray / blue square icons separate the two segments; "~" marks estimates
 - Context occupancy uses the same source as the app's own context ring (`lastAssistantWithUsage`)
 
@@ -172,6 +173,7 @@ DSH-Toolbar/
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| v1.0.1 | 2026-11 | Context pill ring now fills proportionally to actual usage |
 | v1.0.0 | 2026-11 | First release: three pills + dsh-style popups; zero-dep single file; en/zh |
 
 ---

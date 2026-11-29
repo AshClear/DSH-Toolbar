@@ -258,14 +258,28 @@ function computeStats(session) {
 
 /* ---------- plugin ---------- */
 
+/* Progress rings: one icon per 2% step, so the pill's ring matches the real usage. */
+function ringIcon(arc) {
+  return (
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none">' +
+    '<circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.5"/>' +
+    '<circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" pathLength="100" stroke-dasharray="' +
+    arc +
+    ' 100" transform="rotate(-90 8 8)"/>' +
+    '</svg>'
+  );
+}
+
+const ringIcons = {};
+for (let p = 0; p <= 100; p += 2) ringIcons["ring" + p] = ringIcon(p);
+
 const definition = Plugin.define({
   icons: {
     gauge:
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12a6.5 6.5 0 1 1 12 0"/><path d="M8 12l3-4.5"/></svg>',
     database:
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="8" cy="3.5" rx="5.5" ry="2"/><path d="M2.5 3.5v9c0 1.1 2.46 2 5.5 2s5.5-.9 5.5-2v-9"/><path d="M2.5 8c0 1.1 2.46 2 5.5 2s5.5-.9 5.5-2"/></svg>',
-    ring:
-      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="5.5" opacity="0.3"/><path d="M8 2.5a5.5 5.5 0 0 1 5.5 5.5"/></svg>',
+    ...ringIcons,
     squareGray:
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="10" rx="2.5" fill="#9ca3af"/></svg>',
     squareBlue:
@@ -453,7 +467,7 @@ const definition = Plugin.define({
                 { id: "model", label: t("row.modelName"), detail: s.modelName || "—" },
               ];
         return {
-          icon: ctx.icons.ring,
+          icon: ctx.icons["ring" + Math.min(100, Math.round(pct / 2) * 2)],
           label: pct + "%",
           tone: pct >= 90 ? "danger" : pct >= 70 ? "warning" : undefined,
           title,
