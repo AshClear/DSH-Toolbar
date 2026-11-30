@@ -273,10 +273,35 @@ function ringIcon(arc) {
 const ringIcons = {};
 for (let p = 0; p <= 100; p += 2) ringIcons["ring" + p] = ringIcon(p);
 
+// Gauge needle tilt: 0deg points straight up, negative leans left, positive leans right.
+function gaugeIcon(deg) {
+  const a = (deg * Math.PI) / 180;
+  const x = (8 + 5.4 * Math.sin(a)).toFixed(2);
+  const y = (12 - 5.4 * Math.cos(a)).toFixed(2);
+  return (
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12a6.5 6.5 0 1 1 12 0"/><path d="M8 12L' +
+    x +
+    " " +
+    y +
+    '"/></svg>'
+  );
+}
+
+// Output speed tiers: below 30 tok/s, 30-79, and 80+.
+function speedTier(tps) {
+  if (tps == null || !isFinite(tps)) return "gaugeMid";
+  if (tps < 30) return "gaugeLow";
+  if (tps < 80) return "gaugeMid";
+  return "gaugeHigh";
+}
+
+
 const definition = Plugin.define({
   icons: {
-    gauge:
-      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12a6.5 6.5 0 1 1 12 0"/><path d="M8 12l3-4.5"/></svg>',
+    gauge: gaugeIcon(0),
+    gaugeLow: gaugeIcon(-45),
+    gaugeMid: gaugeIcon(0),
+    gaugeHigh: gaugeIcon(45),
     database:
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="8" cy="3.5" rx="5.5" ry="2"/><path d="M2.5 3.5v9c0 1.1 2.46 2 5.5 2s5.5-.9 5.5-2v-9"/><path d="M2.5 8c0 1.1 2.46 2 5.5 2s5.5-.9 5.5-2"/></svg>',
     ...ringIcons,
@@ -403,7 +428,7 @@ const definition = Plugin.define({
         let label = s.rounds + " " + t("rounds") + " " + s.steps + " " + t("steps");
         if (s.tps != null) label += " · " + fmtTps(s.tps);
         return {
-          icon: ctx.icons.gauge,
+          icon: ctx.icons[speedTier(s.tps)],
           label,
           title: t("title"),
           rows: [

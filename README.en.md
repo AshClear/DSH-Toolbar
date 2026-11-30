@@ -58,6 +58,7 @@ Output speed (TPS)    43 tok/s
 ```
 
 - **Rounds** = user messages, **steps** = assistant messages
+- The gauge needle follows output speed: below 30 tok/s leans left, 30–79 upright, 80+ leans right
 - Parallel tool intervals are merged before subtraction, so model time is never double-counted
 - Hidden until the session has its first assistant reply
 
